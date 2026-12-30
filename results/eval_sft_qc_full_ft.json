@@ -1,0 +1,88 @@
+{
+  "label": "sft_qc_full_ft",
+  "model_path": "tmp_sft_ckpt",
+  "precision": "bf16",
+  "num_steps": 4,
+  "num_envs": 32,
+  "seed": 0,
+  "timestamp": "2026-12-30 01:20:33",
+  "mean_ood_success_rate": 0.19791666666666666,
+  "splits": {
+    "ID_main": {
+      "split": "ID_main",
+      "category": "ID",
+      "env_id": "PutOnPlateInScene25Main-v3",
+      "obj_set": "train",
+      "num_episodes": 32,
+      "success_count": 9,
+      "success_rate": 0.28125,
+      "outcome_counts": {
+        "grasp_miss": 10,
+        "success": 9,
+        "timeout_in_progress": 7,
+        "stall_or_oscillation": 6
+      },
+      "mean_chunk_infer_ms": 1511.43,
+      "p95_chunk_infer_ms": 1554.75,
+      "wall_s": 57.16,
+      "video_path": null
+    },
+    "OOD_vision_whole05": {
+      "split": "OOD_vision_whole05",
+      "category": "Vision",
+      "env_id": "PutOnPlateInScene25VisionWhole05-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 5,
+      "success_rate": 0.15625,
+      "outcome_counts": {
+        "grasp_miss": 18,
+        "stall_or_oscillation": 6,
+        "success": 5,
+        "timeout_in_progress": 3
+      },
+      "mean_chunk_infer_ms": 1499.47,
+      "p95_chunk_infer_ms": 1517.74,
+      "wall_s": 59.89,
+      "video_path": null
+    },
+    "OOD_semantic_carrot": {
+      "split": "OOD_semantic_carrot",
+      "category": "Semantic",
+      "env_id": "PutOnPlateInScene25Carrot-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 9,
+      "success_rate": 0.28125,
+      "outcome_counts": {
+        "grasp_miss": 14,
+        "success": 9,
+        "timeout_in_progress": 7,
+        "stall_or_oscillation": 2
+      },
+      "mean_chunk_infer_ms": 1504.26,
+      "p95_chunk_infer_ms": 1519.43,
+      "wall_s": 58.0,
+      "video_path": null
+    },
+    "OOD_exec_eepose": {
+      "split": "OOD_exec_eepose",
+      "category": "Execution",
+      "env_id": "PutOnPlateInScene25EEPose-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 5,
+      "success_rate": 0.15625,
+      "outcome_counts": {
+        "grasp_miss": 18,
+        "stall_or_oscillation": 7,
+        "success": 5,
+        "timeout_in_progress": 2
+      },
+      "mean_chunk_infer_ms": 1501.85,
+      "p95_chunk_infer_ms": 1515.3,
+      "wall_s": 57.36,
+      "video_path": null
+    }
+  }
+}

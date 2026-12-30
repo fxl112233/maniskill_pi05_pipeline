@@ -1,0 +1,394 @@
+{
+  "models": {
+    "sft_qc_lora_r16": {
+      "ID_main": {
+        "split": "ID_main",
+        "category": "ID",
+        "env_id": "PutOnPlateInScene25Main-v3",
+        "obj_set": "train",
+        "num_episodes": 32,
+        "success_count": 12,
+        "success_rate": 0.375,
+        "outcome_counts": {
+          "grasp_miss": 13,
+          "success": 12,
+          "timeout_in_progress": 6,
+          "stall_or_oscillation": 1
+        },
+        "mean_chunk_infer_ms": 1510.94,
+        "p95_chunk_infer_ms": 1553.81,
+        "wall_s": 56.83,
+        "video_path": null
+      },
+      "OOD_vision_whole05": {
+        "split": "OOD_vision_whole05",
+        "category": "Vision",
+        "env_id": "PutOnPlateInScene25VisionWhole05-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 4,
+        "success_rate": 0.125,
+        "outcome_counts": {
+          "grasp_miss": 20,
+          "stall_or_oscillation": 5,
+          "success": 4,
+          "timeout_in_progress": 3
+        },
+        "mean_chunk_infer_ms": 1511.13,
+        "p95_chunk_infer_ms": 1529.93,
+        "wall_s": 59.56,
+        "video_path": null
+      },
+      "OOD_semantic_carrot": {
+        "split": "OOD_semantic_carrot",
+        "category": "Semantic",
+        "env_id": "PutOnPlateInScene25Carrot-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 5,
+        "success_rate": 0.15625,
+        "outcome_counts": {
+          "grasp_miss": 13,
+          "timeout_in_progress": 7,
+          "stall_or_oscillation": 7,
+          "success": 5
+        },
+        "mean_chunk_infer_ms": 1504.41,
+        "p95_chunk_infer_ms": 1526.22,
+        "wall_s": 57.28,
+        "video_path": null
+      },
+      "OOD_exec_eepose": {
+        "split": "OOD_exec_eepose",
+        "category": "Execution",
+        "env_id": "PutOnPlateInScene25EEPose-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 4,
+        "success_rate": 0.125,
+        "outcome_counts": {
+          "grasp_miss": 17,
+          "stall_or_oscillation": 8,
+          "success": 4,
+          "timeout_in_progress": 3
+        },
+        "mean_chunk_infer_ms": 1501.99,
+        "p95_chunk_infer_ms": 1518.6,
+        "wall_s": 55.99,
+        "video_path": null
+      }
+    },
+    "sft_qc_action_expert_only": {
+      "ID_main": {
+        "split": "ID_main",
+        "category": "ID",
+        "env_id": "PutOnPlateInScene25Main-v3",
+        "obj_set": "train",
+        "num_episodes": 32,
+        "success_count": 10,
+        "success_rate": 0.3125,
+        "outcome_counts": {
+          "grasp_miss": 14,
+          "success": 10,
+          "stall_or_oscillation": 6,
+          "timeout_in_progress": 2
+        },
+        "mean_chunk_infer_ms": 1507.07,
+        "p95_chunk_infer_ms": 1560.74,
+        "wall_s": 57.54,
+        "video_path": null
+      },
+      "OOD_vision_whole05": {
+        "split": "OOD_vision_whole05",
+        "category": "Vision",
+        "env_id": "PutOnPlateInScene25VisionWhole05-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 3,
+        "success_rate": 0.09375,
+        "outcome_counts": {
+          "grasp_miss": 15,
+          "timeout_in_progress": 8,
+          "stall_or_oscillation": 6,
+          "success": 3
+        },
+        "mean_chunk_infer_ms": 1501.94,
+        "p95_chunk_infer_ms": 1523.04,
+        "wall_s": 58.35,
+        "video_path": null
+      },
+      "OOD_semantic_carrot": {
+        "split": "OOD_semantic_carrot",
+        "category": "Semantic",
+        "env_id": "PutOnPlateInScene25Carrot-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 8,
+        "success_rate": 0.25,
+        "outcome_counts": {
+          "grasp_miss": 13,
+          "success": 8,
+          "timeout_in_progress": 7,
+          "stall_or_oscillation": 4
+        },
+        "mean_chunk_infer_ms": 1505.35,
+        "p95_chunk_infer_ms": 1518.84,
+        "wall_s": 58.15,
+        "video_path": null
+      },
+      "OOD_exec_eepose": {
+        "split": "OOD_exec_eepose",
+        "category": "Execution",
+        "env_id": "PutOnPlateInScene25EEPose-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 7,
+        "success_rate": 0.21875,
+        "outcome_counts": {
+          "grasp_miss": 19,
+          "success": 7,
+          "stall_or_oscillation": 4,
+          "timeout_in_progress": 2
+        },
+        "mean_chunk_infer_ms": 1501.86,
+        "p95_chunk_infer_ms": 1514.2,
+        "wall_s": 56.96,
+        "video_path": null
+      }
+    },
+    "sft_qc_full_ft": {
+      "ID_main": {
+        "split": "ID_main",
+        "category": "ID",
+        "env_id": "PutOnPlateInScene25Main-v3",
+        "obj_set": "train",
+        "num_episodes": 32,
+        "success_count": 9,
+        "success_rate": 0.28125,
+        "outcome_counts": {
+          "grasp_miss": 10,
+          "success": 9,
+          "timeout_in_progress": 7,
+          "stall_or_oscillation": 6
+        },
+        "mean_chunk_infer_ms": 1511.43,
+        "p95_chunk_infer_ms": 1554.75,
+        "wall_s": 57.16,
+        "video_path": null
+      },
+      "OOD_vision_whole05": {
+        "split": "OOD_vision_whole05",
+        "category": "Vision",
+        "env_id": "PutOnPlateInScene25VisionWhole05-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 5,
+        "success_rate": 0.15625,
+        "outcome_counts": {
+          "grasp_miss": 18,
+          "stall_or_oscillation": 6,
+          "success": 5,
+          "timeout_in_progress": 3
+        },
+        "mean_chunk_infer_ms": 1499.47,
+        "p95_chunk_infer_ms": 1517.74,
+        "wall_s": 59.89,
+        "video_path": null
+      },
+      "OOD_semantic_carrot": {
+        "split": "OOD_semantic_carrot",
+        "category": "Semantic",
+        "env_id": "PutOnPlateInScene25Carrot-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 9,
+        "success_rate": 0.28125,
+        "outcome_counts": {
+          "grasp_miss": 14,
+          "success": 9,
+          "timeout_in_progress": 7,
+          "stall_or_oscillation": 2
+        },
+        "mean_chunk_infer_ms": 1504.26,
+        "p95_chunk_infer_ms": 1519.43,
+        "wall_s": 58.0,
+        "video_path": null
+      },
+      "OOD_exec_eepose": {
+        "split": "OOD_exec_eepose",
+        "category": "Execution",
+        "env_id": "PutOnPlateInScene25EEPose-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 5,
+        "success_rate": 0.15625,
+        "outcome_counts": {
+          "grasp_miss": 18,
+          "stall_or_oscillation": 7,
+          "success": 5,
+          "timeout_in_progress": 2
+        },
+        "mean_chunk_infer_ms": 1501.85,
+        "p95_chunk_infer_ms": 1515.3,
+        "wall_s": 57.36,
+        "video_path": null
+      }
+    },
+    "sft_raw_lora_r16": {
+      "ID_main": {
+        "split": "ID_main",
+        "category": "ID",
+        "env_id": "PutOnPlateInScene25Main-v3",
+        "obj_set": "train",
+        "num_episodes": 32,
+        "success_count": 11,
+        "success_rate": 0.34375,
+        "outcome_counts": {
+          "grasp_miss": 12,
+          "success": 11,
+          "stall_or_oscillation": 7,
+          "timeout_in_progress": 2
+        },
+        "mean_chunk_infer_ms": 1511.46,
+        "p95_chunk_infer_ms": 1542.96,
+        "wall_s": 57.15,
+        "video_path": null
+      },
+      "OOD_vision_whole05": {
+        "split": "OOD_vision_whole05",
+        "category": "Vision",
+        "env_id": "PutOnPlateInScene25VisionWhole05-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 8,
+        "success_rate": 0.25,
+        "outcome_counts": {
+          "grasp_miss": 12,
+          "stall_or_oscillation": 8,
+          "success": 8,
+          "timeout_in_progress": 4
+        },
+        "mean_chunk_infer_ms": 1504.74,
+        "p95_chunk_infer_ms": 1524.66,
+        "wall_s": 57.91,
+        "video_path": null
+      },
+      "OOD_semantic_carrot": {
+        "split": "OOD_semantic_carrot",
+        "category": "Semantic",
+        "env_id": "PutOnPlateInScene25Carrot-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 6,
+        "success_rate": 0.1875,
+        "outcome_counts": {
+          "grasp_miss": 14,
+          "timeout_in_progress": 8,
+          "success": 6,
+          "stall_or_oscillation": 4
+        },
+        "mean_chunk_infer_ms": 1500.34,
+        "p95_chunk_infer_ms": 1511.8,
+        "wall_s": 56.82,
+        "video_path": null
+      },
+      "OOD_exec_eepose": {
+        "split": "OOD_exec_eepose",
+        "category": "Execution",
+        "env_id": "PutOnPlateInScene25EEPose-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 2,
+        "success_rate": 0.0625,
+        "outcome_counts": {
+          "grasp_miss": 17,
+          "stall_or_oscillation": 8,
+          "timeout_in_progress": 5,
+          "success": 2
+        },
+        "mean_chunk_infer_ms": 1500.94,
+        "p95_chunk_infer_ms": 1513.65,
+        "wall_s": 56.36,
+        "video_path": null
+      }
+    },
+    "sft_qc_lora_r16_1e5": {
+      "ID_main": {
+        "split": "ID_main",
+        "category": "ID",
+        "env_id": "PutOnPlateInScene25Main-v3",
+        "obj_set": "train",
+        "num_episodes": 32,
+        "success_count": 19,
+        "success_rate": 0.59375,
+        "outcome_counts": {
+          "success": 19,
+          "grasp_miss": 6,
+          "timeout_in_progress": 4,
+          "stall_or_oscillation": 3
+        },
+        "mean_chunk_infer_ms": 1514.15,
+        "p95_chunk_infer_ms": 1567.79,
+        "wall_s": 56.97,
+        "video_path": null
+      },
+      "OOD_vision_whole05": {
+        "split": "OOD_vision_whole05",
+        "category": "Vision",
+        "env_id": "PutOnPlateInScene25VisionWhole05-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 5,
+        "success_rate": 0.15625,
+        "outcome_counts": {
+          "grasp_miss": 15,
+          "timeout_in_progress": 8,
+          "success": 5,
+          "stall_or_oscillation": 4
+        },
+        "mean_chunk_infer_ms": 1500.1,
+        "p95_chunk_infer_ms": 1516.97,
+        "wall_s": 58.06,
+        "video_path": null
+      },
+      "OOD_semantic_carrot": {
+        "split": "OOD_semantic_carrot",
+        "category": "Semantic",
+        "env_id": "PutOnPlateInScene25Carrot-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 9,
+        "success_rate": 0.28125,
+        "outcome_counts": {
+          "grasp_miss": 11,
+          "timeout_in_progress": 10,
+          "success": 9,
+          "stall_or_oscillation": 2
+        },
+        "mean_chunk_infer_ms": 1505.98,
+        "p95_chunk_infer_ms": 1518.9,
+        "wall_s": 57.63,
+        "video_path": null
+      },
+      "OOD_exec_eepose": {
+        "split": "OOD_exec_eepose",
+        "category": "Execution",
+        "env_id": "PutOnPlateInScene25EEPose-v1",
+        "obj_set": "test",
+        "num_episodes": 32,
+        "success_count": 6,
+        "success_rate": 0.1875,
+        "outcome_counts": {
+          "grasp_miss": 16,
+          "stall_or_oscillation": 7,
+          "success": 6,
+          "timeout_in_progress": 3
+        },
+        "mean_chunk_infer_ms": 1500.67,
+        "p95_chunk_infer_ms": 1520.17,
+        "wall_s": 56.87,
+        "video_path": null
+      }
+    }
+  }
+}

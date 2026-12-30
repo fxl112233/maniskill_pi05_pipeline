@@ -1,0 +1,34 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Large model weights, datasets & raw training checkpoints
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.tar
+*.tar.gz
+*.zip
+data/
+models/
+checkpoints/
+results/rl_run/
+wandb/
+*.tfevents.*
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

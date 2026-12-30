@@ -1,0 +1,63 @@
+{
+  "total_bundles": 4,
+  "passed_bundles": 3,
+  "all_passed": false,
+  "bundles": [
+    {
+      "passed": true,
+      "recorded_len": 21,
+      "replayed_len": 21,
+      "recorded_success": true,
+      "replayed_success": true,
+      "max_state_abs_err": 0.003220844082534313,
+      "mean_state_abs_err": 0.00020539011165965348,
+      "max_reward_abs_err": 0.0,
+      "state_tol": 0.005,
+      "reward_tol": 0.02,
+      "episode_id": "rl20_verified_ID_main_env0",
+      "task_id": "PutOnPlateInScene25Main-v3"
+    },
+    {
+      "passed": true,
+      "recorded_len": 80,
+      "replayed_len": 80,
+      "recorded_success": false,
+      "replayed_success": false,
+      "max_state_abs_err": 0.0011180154979228973,
+      "mean_state_abs_err": 3.1055922590894625e-05,
+      "max_reward_abs_err": 0.0,
+      "state_tol": 0.005,
+      "reward_tol": 0.02,
+      "episode_id": "rl20_verified_ID_main_env6",
+      "task_id": "PutOnPlateInScene25Main-v3"
+    },
+    {
+      "passed": true,
+      "recorded_len": 22,
+      "replayed_len": 22,
+      "recorded_success": true,
+      "replayed_success": true,
+      "max_state_abs_err": 0.0008141547441482544,
+      "mean_state_abs_err": 3.1284322176361457e-05,
+      "max_reward_abs_err": 0.0,
+      "state_tol": 0.005,
+      "reward_tol": 0.02,
+      "episode_id": "rl20_verified_OOD_vision_image_env0",
+      "task_id": "PutOnPlateInScene25VisionImage-v1"
+    },
+    {
+      "passed": false,
+      "recorded_len": 80,
+      "replayed_len": 80,
+      "recorded_success": false,
+      "replayed_success": false,
+      "max_state_abs_err": 0.010284841060638428,
+      "mean_state_abs_err": 0.0005067841266281903,
+      "max_reward_abs_err": 0.0,
+      "state_tol": 0.005,
+      "reward_tol": 0.02,
+      "episode_id": "rl20_verified_OOD_vision_image_env3",
+      "task_id": "PutOnPlateInScene25VisionImage-v1"
+    }
+  ]
+}

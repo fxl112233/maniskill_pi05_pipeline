@@ -1,0 +1,48 @@
+# ManiSkill3 PutOnPlateInScene25 ID + OOD Evaluation Suite (RL4VLA protocol)
+# Every split uses deterministic fixed reset state IDs for apples-to-apples comparisons.
+defaults:
+  num_envs: 64
+  max_episode_steps: 80
+  sim_freq: 500
+  control_freq: 5
+  action_chunk: 5
+  num_steps: 4
+  seed: 0
+
+splits:
+  - name: ID_main
+    category: ID
+    env_id: PutOnPlateInScene25Main-v3
+    obj_set: train
+  - name: OOD_vision_image
+    category: Vision
+    env_id: PutOnPlateInScene25VisionImage-v1
+    obj_set: test
+  - name: OOD_vision_texture05
+    category: Vision
+    env_id: PutOnPlateInScene25VisionTexture05-v1
+    obj_set: test
+  - name: OOD_vision_whole05
+    category: Vision
+    env_id: PutOnPlateInScene25VisionWhole05-v1
+    obj_set: test
+  - name: OOD_semantic_carrot
+    category: Semantic
+    env_id: PutOnPlateInScene25Carrot-v1
+    obj_set: test
+  - name: OOD_semantic_plate
+    category: Semantic
+    env_id: PutOnPlateInScene25Plate-v1
+    obj_set: test
+  - name: OOD_semantic_instruct
+    category: Semantic
+    env_id: PutOnPlateInScene25Instruct-v1
+    obj_set: test
+  - name: OOD_exec_position
+    category: Execution
+    env_id: PutOnPlateInScene25Position-v1
+    obj_set: test
+  - name: OOD_exec_eepose
+    category: Execution
+    env_id: PutOnPlateInScene25EEPose-v1
+    obj_set: test

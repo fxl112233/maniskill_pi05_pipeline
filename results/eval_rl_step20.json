@@ -1,0 +1,179 @@
+{
+  "label": "our_rl_ppo_step20",
+  "model_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/results/rl_run/maniskill_ppo_pi05_48gb/checkpoints/global_step_20",
+  "precision": "bf16",
+  "num_steps": 4,
+  "num_envs": 32,
+  "seed": 0,
+  "timestamp": "2026-12-30 03:50:25",
+  "mean_ood_success_rate": 0.58984375,
+  "splits": {
+    "ID_main": {
+      "split": "ID_main",
+      "category": "ID",
+      "env_id": "PutOnPlateInScene25Main-v3",
+      "obj_set": "train",
+      "num_episodes": 32,
+      "success_count": 25,
+      "success_rate": 0.78125,
+      "outcome_counts": {
+        "success": 25,
+        "timeout_in_progress": 3,
+        "grasp_miss": 3,
+        "stall_or_oscillation": 1
+      },
+      "mean_chunk_infer_ms": 1512.99,
+      "p95_chunk_infer_ms": 1541.23,
+      "wall_s": 58.75,
+      "video_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/eval_our_rl_ppo_step20_ID_main.mp4"
+    },
+    "OOD_vision_image": {
+      "split": "OOD_vision_image",
+      "category": "Vision",
+      "env_id": "PutOnPlateInScene25VisionImage-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 23,
+      "success_rate": 0.71875,
+      "outcome_counts": {
+        "success": 23,
+        "timeout_in_progress": 5,
+        "grasp_miss": 4
+      },
+      "mean_chunk_infer_ms": 1499.32,
+      "p95_chunk_infer_ms": 1510.5,
+      "wall_s": 57.78,
+      "video_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/eval_our_rl_ppo_step20_OOD_vision_image.mp4"
+    },
+    "OOD_vision_texture05": {
+      "split": "OOD_vision_texture05",
+      "category": "Vision",
+      "env_id": "PutOnPlateInScene25VisionTexture05-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 20,
+      "success_rate": 0.625,
+      "outcome_counts": {
+        "success": 20,
+        "grasp_miss": 6,
+        "timeout_in_progress": 5,
+        "stall_or_oscillation": 1
+      },
+      "mean_chunk_infer_ms": 1500.88,
+      "p95_chunk_infer_ms": 1514.71,
+      "wall_s": 60.4,
+      "video_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/eval_our_rl_ppo_step20_OOD_vision_texture05.mp4"
+    },
+    "OOD_vision_whole05": {
+      "split": "OOD_vision_whole05",
+      "category": "Vision",
+      "env_id": "PutOnPlateInScene25VisionWhole05-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 16,
+      "success_rate": 0.5,
+      "outcome_counts": {
+        "success": 16,
+        "timeout_in_progress": 10,
+        "grasp_miss": 6
+      },
+      "mean_chunk_infer_ms": 1502.54,
+      "p95_chunk_infer_ms": 1517.77,
+      "wall_s": 61.11,
+      "video_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/eval_our_rl_ppo_step20_OOD_vision_whole05.mp4"
+    },
+    "OOD_semantic_carrot": {
+      "split": "OOD_semantic_carrot",
+      "category": "Semantic",
+      "env_id": "PutOnPlateInScene25Carrot-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 16,
+      "success_rate": 0.5,
+      "outcome_counts": {
+        "success": 16,
+        "timeout_in_progress": 9,
+        "grasp_miss": 7
+      },
+      "mean_chunk_infer_ms": 1502.37,
+      "p95_chunk_infer_ms": 1522.35,
+      "wall_s": 59.58,
+      "video_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/eval_our_rl_ppo_step20_OOD_semantic_carrot.mp4"
+    },
+    "OOD_semantic_plate": {
+      "split": "OOD_semantic_plate",
+      "category": "Semantic",
+      "env_id": "PutOnPlateInScene25Plate-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 25,
+      "success_rate": 0.78125,
+      "outcome_counts": {
+        "success": 25,
+        "grasp_miss": 3,
+        "timeout_in_progress": 2,
+        "stall_or_oscillation": 2
+      },
+      "mean_chunk_infer_ms": 1496.48,
+      "p95_chunk_infer_ms": 1507.83,
+      "wall_s": 59.14,
+      "video_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/eval_our_rl_ppo_step20_OOD_semantic_plate.mp4"
+    },
+    "OOD_semantic_instruct": {
+      "split": "OOD_semantic_instruct",
+      "category": "Semantic",
+      "env_id": "PutOnPlateInScene25Instruct-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 23,
+      "success_rate": 0.71875,
+      "outcome_counts": {
+        "success": 23,
+        "timeout_in_progress": 5,
+        "grasp_miss": 3,
+        "stall_or_oscillation": 1
+      },
+      "mean_chunk_infer_ms": 1499.47,
+      "p95_chunk_infer_ms": 1509.67,
+      "wall_s": 58.38,
+      "video_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/eval_our_rl_ppo_step20_OOD_semantic_instruct.mp4"
+    },
+    "OOD_exec_position": {
+      "split": "OOD_exec_position",
+      "category": "Execution",
+      "env_id": "PutOnPlateInScene25Position-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 15,
+      "success_rate": 0.46875,
+      "outcome_counts": {
+        "success": 15,
+        "grasp_miss": 13,
+        "timeout_in_progress": 4
+      },
+      "mean_chunk_infer_ms": 1502.24,
+      "p95_chunk_infer_ms": 1527.14,
+      "wall_s": 58.27,
+      "video_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/eval_our_rl_ppo_step20_OOD_exec_position.mp4"
+    },
+    "OOD_exec_eepose": {
+      "split": "OOD_exec_eepose",
+      "category": "Execution",
+      "env_id": "PutOnPlateInScene25EEPose-v1",
+      "obj_set": "test",
+      "num_episodes": 32,
+      "success_count": 13,
+      "success_rate": 0.40625,
+      "outcome_counts": {
+        "success": 13,
+        "grasp_miss": 10,
+        "timeout_in_progress": 5,
+        "stall_or_oscillation": 4
+      },
+      "mean_chunk_infer_ms": 1498.35,
+      "p95_chunk_infer_ms": 1512.11,
+      "wall_s": 58.63,
+      "video_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/eval_our_rl_ppo_step20_OOD_exec_eepose.mp4"
+    }
+  }
+}

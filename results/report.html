@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>ManiSkill3 x Pi0.5 Pipeline Report</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 1080px; margin: 2rem auto; padding: 0 1.2rem; color: #111827; line-height: 1.5; }
+  h1 { border-bottom: 2px solid #2563EB; padding-bottom: .4rem; }
+  h2 { margin-top: 2rem; color: #1E3A8A; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .92rem; }
+  th, td { border: 1px solid #e5e7eb; padding: .45rem .7rem; text-align: left; }
+  th { background: #f3f4f6; }
+  figure { margin: 1.5rem 0; }
+  figcaption { font-size: .88rem; color: #4b5563; margin-top: .3rem; }
+  pre { background: #f9fafb; padding: .9rem; border-radius: 6px; overflow-x: auto; font-size: .84rem; }
+</style>
+</head>
+<body>
+<h1>ManiSkill3 × π<sub>0.5</sub> Embodied Pipeline Audit Report</h1>
+<p>Generated strictly from verified JSON run artifacts in <code>results/</code>.</p>
+<h2>1. ID &amp; OOD Evaluation Matrix</h2><table><tr><th>Checkpoint</th><th>Split</th><th>Success Rate</th><th>Episodes</th></tr><tr><td>official_sft_base</td><td>ID_main</td><td>50.0%</td><td>32</td></tr><tr><td>official_sft_base</td><td>OOD_vision_image</td><td>56.2%</td><td>32</td></tr><tr><td>official_sft_base</td><td>OOD_vision_texture05</td><td>40.6%</td><td>32</td></tr><tr><td>official_sft_base</td><td>OOD_vision_whole05</td><td>37.5%</td><td>32</td></tr><tr><td>official_sft_base</td><td>OOD_semantic_carrot</td><td>37.5%</td><td>32</td></tr><tr><td>official_sft_base</td><td>OOD_semantic_plate</td><td>68.8%</td><td>32</td></tr><tr><td>official_sft_base</td><td>OOD_semantic_instruct</td><td>68.8%</td><td>32</td></tr><tr><td>official_sft_base</td><td>OOD_exec_position</td><td>31.2%</td><td>32</td></tr><tr><td>official_sft_base</td><td>OOD_exec_eepose</td><td>18.8%</td><td>32</td></tr><tr><td>our_rl_ppo_step20</td><td>ID_main</td><td>78.1%</td><td>32</td></tr><tr><td>our_rl_ppo_step20</td><td>OOD_vision_image</td><td>71.9%</td><td>32</td></tr><tr><td>our_rl_ppo_step20</td><td>OOD_vision_texture05</td><td>62.5%</td><td>32</td></tr><tr><td>our_rl_ppo_step20</td><td>OOD_vision_whole05</td><td>50.0%</td><td>32</td></tr><tr><td>our_rl_ppo_step20</td><td>OOD_semantic_carrot</td><td>50.0%</td><td>32</td></tr><tr><td>our_rl_ppo_step20</td><td>OOD_semantic_plate</td><td>78.1%</td><td>32</td></tr><tr><td>our_rl_ppo_step20</td><td>OOD_semantic_instruct</td><td>71.9%</td><td>32</td></tr><tr><td>our_rl_ppo_step20</td><td>OOD_exec_position</td><td>46.9%</td><td>32</td></tr><tr><td>our_rl_ppo_step20</td><td>OOD_exec_eepose</td><td>40.6%</td><td>32</td></tr><tr><td>our_rl_ppo_step5</td><td>ID_main</td><td>56.2%</td><td>32</td></tr><tr><td>our_rl_ppo_step5</td><td>OOD_vision_image</td><td>56.2%</td><td>32</td></tr><tr><td>our_rl_ppo_step5</td><td>OOD_vision_texture05</td><td>31.2%</td><td>32</td></tr><tr><td>our_rl_ppo_step5</td><td>OOD_vision_whole05</td><td>37.5%</td><td>32</td></tr><tr><td>our_rl_ppo_step5</td><td>OOD_semantic_carrot</td><td>37.5%</td><td>32</td></tr><tr><td>our_rl_ppo_step5</td><td>OOD_semantic_plate</td><td>65.6%</td><td>32</td></tr><tr><td>our_rl_ppo_step5</td><td>OOD_semantic_instruct</td><td>62.5%</td><td>32</td></tr><tr><td>our_rl_ppo_step5</td><td>OOD_exec_position</td><td>46.9%</td><td>32</td></tr><tr><td>our_rl_ppo_step5</td><td>OOD_exec_eepose</td><td>34.4%</td><td>32</td></tr></table><h2>2. Pi0.5 SFT Strategy Comparison</h2><table><tr><th>Strategy</th><th>Trainable Params</th><th>Peak VRAM</th><th>Samples/s</th><th>Final Loss</th><th>Eval SR</th></tr><tr><td>qc_lora_r16</td><td>8.36M (0.25%)</td><td>9.09 GB</td><td>7.42</td><td>0.0437</td><td>37.5%</td></tr><tr><td>qc_action_expert_only</td><td>430.10M (12.83%)</td><td>11.53 GB</td><td>7.43</td><td>0.0399</td><td>31.2%</td></tr><tr><td>qc_full_ft</td><td>3353.43M (100.00%)</td><td>31.66 GB</td><td>5.16</td><td>0.0407</td><td>28.1%</td></tr><tr><td>raw_lora_r16</td><td>8.36M (0.25%)</td><td>9.09 GB</td><td>7.41</td><td>0.0329</td><td>34.4%</td></tr><tr><td>qc_lora_r16_1e5</td><td>8.36M (0.25%)</td><td>9.09 GB</td><td>7.42</td><td>0.0498</td><td>59.4%</td></tr></table><h2>3. Async Policy Server Inference Profiling</h2><table><tr><th>Config</th><th>P50 (ms)</th><th>P95 (ms)</th><th>P99 (ms)</th><th>Peak VRAM</th><th>Closed-Loop SR</th></tr><tr><td>bf16_steps10</td><td>259.9</td><td>283.6</td><td>294.9</td><td>6.64 GB</td><td>43.8%</td></tr><tr><td>bf16_steps5</td><td>214.9</td><td>232.2</td><td>238.4</td><td>6.64 GB</td><td>37.5%</td></tr><tr><td>bf16_steps4</td><td>204.4</td><td>222.6</td><td>229.1</td><td>6.64 GB</td><td>50.0%</td></tr><tr><td>bf16_steps2</td><td>185.8</td><td>203.1</td><td>217.5</td><td>6.64 GB</td><td>50.0%</td></tr><tr><td>bf16_steps1</td><td>177.0</td><td>195.3</td><td>205.0</td><td>6.64 GB</td><td>12.5%</td></tr><tr><td>fp32_steps4</td><td>231.6</td><td>256.3</td><td>263.2</td><td>12.82 GB</td><td>68.8%</td></tr></table><h2>4. Hardware Fault-Injection Stress Test</h2><table><tr><th>Fault Scenario</th><th>Success Rate</th><th>Episodes</th><th>Mean Latency</th></tr><tr><td>clean</td><td>75.0%</td><td>16</td><td>206.2 ms</td></tr><tr><td>obs_delay_1</td><td>87.5%</td><td>16</td><td>208.8 ms</td></tr><tr><td>obs_delay_2</td><td>25.0%</td><td>16</td><td>206.0 ms</td></tr><tr><td>frame_drop_20pct</td><td>75.0%</td><td>16</td><td>205.1 ms</td></tr><tr><td>blur_k5</td><td>62.5%</td><td>16</td><td>203.1 ms</td></tr><tr><td>rgb_noise_15</td><td>81.2%</td><td>16</td><td>202.1 ms</td></tr><tr><td>occlusion_20pct</td><td>56.2%</td><td>16</td><td>202.6 ms</td></tr><tr><td>action_delay_1</td><td>62.5%</td><td>16</td><td>204.7 ms</td></tr><tr><td>action_noise_0.08</td><td>0.0%</td><td>16</td><td>207.1 ms</td></tr><tr><td>combined_harsh</td><td>0.0%</td><td>16</td><td>206.6 ms</td></tr></table><h2>5. Deterministic Regression Replay Audit</h2><pre>{
+  &quot;total_bundles&quot;: 4,
+  &quot;passed_bundles&quot;: 3,
+  &quot;all_passed&quot;: false,
+  &quot;bundles&quot;: [
+    {
+      &quot;passed&quot;: true,
+      &quot;recorded_len&quot;: 21,
+      &quot;replayed_len&quot;: 21,
+      &quot;recorded_success&quot;: true,
+      &quot;replayed_success&quot;: true,
+      &quot;max_state_abs_err&quot;: 0.003220844082534313,
+      &quot;mean_state_abs_err&quot;: 0.00020539011165965348,
+      &quot;max_reward_abs_err&quot;: 0.0,
+      &quot;state_tol&quot;: 0.005,
+      &quot;reward_tol&quot;: 0.02,
+      &quot;episode_id&quot;: &quot;rl20_verified_ID_main_env0&quot;,
+      &quot;task_id&quot;: &quot;PutOnPlateInScene25Main-v3&quot;
+    },
+    {
+      &quot;passed&quot;: true,
+      &quot;recorded_len&quot;: 80,
+      &quot;replayed_len&quot;: 80,
+      &quot;recorded_success&quot;: false,
+      &quot;replayed_success&quot;: false,
+      &quot;max_state_abs_err&quot;: 0.0011180154979228973,
+      &quot;mean_state_abs_err&quot;: 3.1055922590894625e-05,
+      &quot;max_reward_abs_err&quot;: 0.0,
+      &quot;state_tol&quot;: 0.005,
+      &quot;reward_tol&quot;: 0.02,
+      &quot;episode_id&quot;: &quot;rl20_verified_ID_main_env6&quot;,
+      &quot;task_id&quot;: &quot;PutOnPlateInScene25Main-v3&quot;
+    },
+    {
+      &quot;passed&quot;: true,
+      &quot;recorded_len&quot;: 22,
+      &quot;replayed_len&quot;: 22,
+      &quot;recorded_success&quot;: true,
+      &quot;replayed_success&quot;: true,
+      &quot;max_state_abs_err&quot;: 0.0008141547441482544,
+      &quot;mean_state_abs_err&quot;: 3.1284322176361457e-05,
+      &quot;max_reward_abs_err&quot;: 0.0,
+      &quot;state_tol&quot;: 0.005,
+      &quot;reward_tol&quot;: 0.02,
+      &quot;episode_id&quot;: &quot;rl20_verified_OOD_vision_image_env0&quot;,
+      &quot;task_id&quot;: &quot;PutOnPlateInScene25VisionImage-v1&quot;
+    },
+    {
+      &quot;passed&quot;: false,
+      &quot;recorded_len&quot;: 80,
+      &quot;replayed_len&quot;: 80,
+      &quot;recorded_success&quot;: false,
+      &quot;replayed_success&quot;: false,
+      &quot;max_state_abs_err&quot;: 0.010284841060638428,
+      &quot;mean_state_abs_err&quot;: 0.0005067841266281903,
+      &quot;max_reward_abs_err&quot;: 0.0,
+      &quot;state_tol&quot;: 0.005,
+      &quot;reward_tol&quot;: 0.02,
+      &quot;episode_id&quot;: &quot;rl20_verified_OOD_vision_image_env3&quot;,
+      &quot;task_id&quot;: &quot;PutOnPlateInScene25VisionImage-v1&quot;
+    }
+  ]
+}</pre>
+<h2>Figures</h2>
+<figure><img src='../media/fig_eval_id_ood.png' style='max-width:100%;border:1px solid #e5e7eb;border-radius:8px;'/><figcaption>ID vs OOD Success Rate</figcaption></figure><figure><img src='../media/fig_failure_breakdown.png' style='max-width:100%;border:1px solid #e5e7eb;border-radius:8px;'/><figcaption>Failure Taxonomy Breakdown</figcaption></figure><figure><img src='../media/fig_sft_efficiency.png' style='max-width:100%;border:1px solid #e5e7eb;border-radius:8px;'/><figcaption>SFT Strategy Efficiency (48GB 4090)</figcaption></figure><figure><img src='../media/fig_latency_pareto.png' style='max-width:100%;border:1px solid #e5e7eb;border-radius:8px;'/><figcaption>Latency vs Success Pareto</figcaption></figure><figure><img src='../media/fig_fault_robustness.png' style='max-width:100%;border:1px solid #e5e7eb;border-radius:8px;'/><figcaption>Hardware Fault Robustness</figcaption></figure>
+</body>
+</html>

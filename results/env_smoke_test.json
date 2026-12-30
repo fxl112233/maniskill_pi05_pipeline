@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-30 00:26:17",
+  "torch_version": "2.6.0+cu124",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "gpu_vram_total_gb": 47.5,
+  "bf16_supported": true,
+  "env_id": "PutOnPlateInScene25Main-v3",
+  "env_init_s": 3.567,
+  "sample_instruction": "put hamburger on plate",
+  "num_envs": 8,
+  "steps": 25,
+  "step_wall_s": 8.066,
+  "env_steps_per_sec": 24.8,
+  "frame_shape": [
+    480,
+    640,
+    3
+  ],
+  "pixel_mean": 161.05,
+  "pixel_std": 58.34,
+  "peak_vram_gb": 0.178,
+  "mp4_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/smoke_put_on_plate.mp4",
+  "mp4_bytes": 156569,
+  "keyframe_path": "/home/fangxiaolin/embodied_intern_proj/maniskill_pi05_pipeline/media/smoke_keyframe.png",
+  "status": "PASS"
+}
